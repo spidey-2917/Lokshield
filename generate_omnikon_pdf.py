@@ -442,7 +442,7 @@ html_content = """<!DOCTYPE html>
       <div class="form-header-num">01 // 07</div>
       <div class="form-group">
         <div class="form-label">Team Name</div>
-        <div class="form-val">LokShield Innovators</div>
+        <div class="form-val">Baigani Dhoomketu</div>
       </div>
       <div class="form-group">
         <div class="form-label">Members</div>
@@ -450,7 +450,7 @@ html_content = """<!DOCTYPE html>
       </div>
       <div class="form-group">
         <div class="form-label">Theme</div>
-        <div class="form-val">Cybersecurity & Regional AI Defense</div>
+        <div class="form-val">Cybersecurity, Blockchain & Digital Trust</div>
       </div>
       <div class="form-group" style="margin-bottom: 0;">
         <div class="form-label">Problem Statement</div>
